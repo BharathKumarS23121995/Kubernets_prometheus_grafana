@@ -11,6 +11,10 @@ variable "vpc_cidr" {
   description = "CIDR block for the VPC"
   type        = string
 }
+variable "vpc_id" {
+  description = "VPC ID"
+  type        = string
+}
 
 variable "subnet_cidr" {
   description = "CIDR block for the subnet"
@@ -69,5 +73,9 @@ variable "instance_type" {
 
 variable "key_name" {
   description = "Key pair name for EC2"
+  type        = string
+}
+variable "user_data_script" {
+  description = "Path to EC2 user_data script"
   type        = string
 }

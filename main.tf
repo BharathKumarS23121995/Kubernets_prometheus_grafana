@@ -25,5 +25,5 @@ module "ec2" {
   subnet_id     = module.vpc.this_subnet_id
   sg_ids        = [module.sg.this_sg_id]
   tags          = var.tags
-  user_data_script = "scripts/setup.sh"  # Separate script for EC2 bootstrapping
+  user_data_script =  file(var.user_data_script)  # Separate script for EC2 bootstrapping
 }
